@@ -2771,3 +2771,32 @@ body.uk-commandbar {
         transform: none !important;
     }
 }
+
+/* Record assistant supplied by the optional assistant feature. */
+body #AssistantToggle,
+body #RecordAssistant {
+    --assistant-paper: var(--uk-bg);
+    --assistant-field: var(--uk-page-bg);
+    --assistant-line: var(--uk-field-border);
+    --assistant-accent: var(--uk-link-bg);
+    --assistant-label: var(--uk-link-active);
+    font-family: var(--uk-font);
+    color: var(--uk-text);
+    box-shadow: var(--uk-bubble-shadow);
+}
+
+body #AssistantToggle,
+body #RecordAssistant button {
+    border-color: transparent;
+    color: var(--uk-link-active);
+    transition: var(--uk-transition);
+}
+
+body #RecordAssistant :is(input, textarea, select, button, .assistant-user) {
+    border-radius: var(--uk-radius-lg);
+}
+
+body #AssistantToggle:hover,
+body #RecordAssistant button:hover {
+    background: var(--uk-link-bg-active);
+}
